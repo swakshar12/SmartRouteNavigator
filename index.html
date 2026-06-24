@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartRouteNavigator - Intelligent Route Navigation System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">🗺️</span>
+                <span class="logo-text">SmartRouteNavigator</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#demo">Demo</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>SmartRouteNavigator</h1>
+                <p class="tagline">Intelligent Route Navigation System</p>
+                <p class="description">Navigate smarter, not harder. Our AI-powered routing system finds the optimal path for your journey.</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('demo')">Try Now</button>
+                    <a href="https://github.com/swakshar12/SmartRouteNavigator" class="btn btn-secondary">View on GitHub</a>
+                </div>
+            </div>
+            <div class="hero-illustration">
+                <div class="map-preview">📍</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2>Key Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Lightning Fast</h3>
+                    <p>Optimized algorithms compute routes in milliseconds</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Accurate Navigation</h3>
+                    <p>Precise turn-by-turn directions with real-time updates</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚗</div>
+                    <h3>Multiple Routes</h3>
+                    <p>Compare different route options and choose the best</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Smart Analytics</h3>
+                    <p>Analyze traffic patterns and predict delays</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Secure & Private</h3>
+                    <p>Your route data is encrypted and never shared</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Cross-Platform</h3>
+                    <p>Works seamlessly on desktop, mobile, and tablets</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2>How It Works</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Enter Destination</h3>
+                    <p>Input your starting point and destination</p>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Analyze Routes</h3>
+                    <p>Algorithm calculates optimal paths</p>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Real-time Navigation</h3>
+                    <p>Get live directions and updates</p>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Arrive Successfully</h3>
+                    <p>Reach your destination efficiently</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section id="demo" class="demo">
+        <div class="container">
+            <h2>Interactive Demo</h2>
+            <div class="demo-container">
+                <div class="input-group">
+                    <label for="start-point">Starting Point:</label>
+                    <input type="text" id="start-point" placeholder="Enter starting location" value="Times Square">
+                </div>
+                <div class="input-group">
+                    <label for="end-point">Destination:</label>
+                    <input type="text" id="end-point" placeholder="Enter destination" value="Central Park">
+                </div>
+                <button class="btn btn-primary" onclick="calculateRoute()">Calculate Route</button>
+                
+                <div id="route-result" class="route-result" style="display:none;">
+                    <div class="result-card">
+                        <h3>Shortest Route</h3>
+                        <p id="shortest-distance"></p>
+                        <p id="shortest-time"></p>
+                    </div>
+                    <div class="result-card">
+                        <h3>Fastest Route</h3>
+                        <p id="fastest-distance"></p>
+                        <p id="fastest-time"></p>
+                    </div>
+                    <div class="result-card">
+                        <h3>Scenic Route</h3>
+                        <p id="scenic-distance"></p>
+                        <p id="scenic-time"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get Involved</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Join the Community</h3>
+                    <p>SmartRouteNavigator is an open-source project. We welcome contributions from developers worldwide.</p>
+                    <div class="contact-links">
+                        <a href="https://github.com/swakshar12/SmartRouteNavigator" class="contact-link">🔗 GitHub Repository</a>
+                        <a href="https://github.com/swakshar12" class="contact-link">👤 GitHub Profile</a>
+                    </div>
+                </div>
+                <div class="newsletter">
+                    <h3>Subscribe for Updates</h3>
+                    <form onsubmit="handleNewsletterSubmit(event)">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 SmartRouteNavigator. All rights reserved.</p>
+            <p>Built with ❤️ by <a href="https://github.com/swakshar12">swakshar12</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
